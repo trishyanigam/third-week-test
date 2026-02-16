@@ -1,0 +1,27 @@
+body {
+  background: whitesmoke;
+}
+
+.container {
+  width: 350px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+}
+
+.input-group {
+  margin: 10px 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 7px;
+  border-radius: 5px;
+  border: 1px solid black;
+}
